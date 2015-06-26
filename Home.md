@@ -13,8 +13,8 @@ Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and htt
 * RXTX library (http://rxtx.qbang.org/wiki/index.php/Installation or http://www.agaveblue.org/howtos/Comm_How-To.shtml). Not required for emulation.
 
 **Running:**
-* [Download](https://github.com/estevaosaleme/PlaySEM_SERenderer/...) alpha binaries
-* Uncompress PlaySEM_SERenderer.zip
+* [Download](https://github.com/estevaosaleme/PlaySEM_SERenderer/releases) last release
+* Uncompress PlaySEM_SERenderer<version>.zip
 * `java -jar PlaySEM_SERenderer.jar -Dcom.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.fastBoot=true`
 
 **Configuration (config.properties):**<br />
