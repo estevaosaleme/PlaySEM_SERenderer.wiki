@@ -4,6 +4,10 @@ SE Renderer is multi-platform tool for transformation of sensory effects metadat
 
 Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
 
+![Interface of the PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
+
+![PlaySEM Conceptual Architecture](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_conceptual_architecture.png)
+
 **Pre-requisites:**
 * Java 1.7 or greater (http://www.java.com/en/download)
 * RXTX library (http://rxtx.qbang.org/wiki/index.php/Installation or http://www.agaveblue.org/howtos/Comm_How-To.shtml). Not required for emulation.
