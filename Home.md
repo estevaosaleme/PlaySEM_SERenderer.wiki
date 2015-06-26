@@ -2,7 +2,7 @@
 
 SE Renderer is multi-platform tool for transformation of sensory effects metadata (MPEG-V format) in commands for operating the actuators, conveying information from the virtual world to the real world. It is the central component of PlaySEM architecture and can be reused with other Media Players or applications, requiring an adaptation for UPnP communication.
 
-Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
+Demo videos are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
 
 **PlaySEM SE Renderer**
 ![PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
