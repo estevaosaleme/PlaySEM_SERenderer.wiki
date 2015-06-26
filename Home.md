@@ -14,7 +14,7 @@ Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and htt
 
 **Running:**
 * [Download](https://github.com/estevaosaleme/PlaySEM_SERenderer/releases) last release
-* Uncompress PlaySEM_SERenderer<version>.zip
+* Uncompress PlaySEM_SERenderer_< version >.zip
 * `java -jar PlaySEM_SERenderer.jar -Dcom.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.fastBoot=true`
 
 **Configuration (config.properties):**<br />
