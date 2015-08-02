@@ -7,7 +7,7 @@ Demo videos are available at: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and ht
 **PlaySEM SE Renderer**
 ![PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
 
-**PlaySEM Conceptual Architecture**
+**PlaySEM Architecture**
 ![PlaySEM Conceptual Architecture](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_conceptual_architecture.png)
 
 **Pre-requisites:**
