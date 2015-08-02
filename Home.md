@@ -8,7 +8,7 @@ Demo videos are available at: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and ht
 ![PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
 
 **PlaySEM Architecture**
-![PlaySEM Conceptual Architecture](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_conceptual_architecture.png)
+![PlaySEM Architecture](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_conceptual_architecture.png)
 
 **Pre-requisites:**
 * Java 1.7 or greater (http://www.java.com/en/download)
