@@ -4,6 +4,8 @@ SE Renderer is multi-platform tool for transformation of sensory effects metadat
 
 Demo videos are available at: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
 
+Related paper: http://dx.doi.org/10.1145/2820426.2820450
+
 **PlaySEM SE Renderer**
 ![PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
 
