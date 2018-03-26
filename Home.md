@@ -9,9 +9,6 @@ Related paper: http://dx.doi.org/10.1145/2820426.2820450
 **PlaySEM SE Renderer**
 ![PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
 
-**PlaySEM Architecture**
-![PlaySEM Architecture](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_conceptual_architecture.png)
-
 **Pre-requisites:**
 * Java 1.7 or greater (http://www.java.com/en/download)
 * RXTX library (http://rxtx.qbang.org/wiki/index.php/Installation or http://www.agaveblue.org/howtos/Comm_How-To.shtml). Not required for emulation.
