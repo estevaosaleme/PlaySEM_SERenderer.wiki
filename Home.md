@@ -28,5 +28,5 @@ Related paper: http://dx.doi.org/10.1145/2820426.2820450
 `serial_port=COM3`
 <br />
 ***
-Visit **PlaySEM SE Video Player** wiki at: https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki<br />
-Please report an application crash (or bug) via [issue tracker](https://github.com/estevaosaleme/PlaySEM_SERenderer/issues).
+Visit the **PlaySEM SE Video Player** wiki at: https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki<br />
+Please, report any application crash (or bug) via [issue tracker](https://github.com/estevaosaleme/PlaySEM_SERenderer/issues).
