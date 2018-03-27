@@ -2,9 +2,10 @@
 
 SE Renderer is multi-platform tool for transformation of sensory effects metadata (MPEG-V format) in commands for operating the actuators, conveying information from the virtual world to the real world. It is the central component of PlaySEM architecture and can be reused with others Media Players or applications, requiring an adaptation for UPnP communication.
 
-Demo videos are available at: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
-
-Related paper: http://dx.doi.org/10.1145/2820426.2820450
+Related paper: 
+[PlaySEM: a Platform for Rendering MulSeMedia Compatible with MPEG-V](http://dx.doi.org/10.1145/2820426.2820450)
+[An Event-Driven Approach to Integrating Multi-sensory Effects to Interactive Environments](https://doi.org/10.1109/SMC.2015.178)
+[Time Evaluation for the Integration of a Gestural Interactive Application with a Distributed Mulsemedia Platform](https://doi.org/10.1145/3083187.3084013)
 
 **PlaySEM SE Renderer**
 ![PlaySEM SE Renderer](https://github.com/estevaosaleme/PlaySEM_SERenderer/blob/master/docs/PlaySEM_SERenderer_Interface.png)
@@ -27,6 +28,8 @@ Related paper: http://dx.doi.org/10.1145/2820426.2820450
 `# Specifies the serial port for communication with devices.`<br />
 `serial_port=COM3`
 <br />
+`# Specifies the protocol to communicate with multimedia applications (it need version 1.1.0 or higher). Choices: UPNP, COAP, MQTT, WEBSOCKET.`<br />
+`communicationMode=UPNP`
 ***
 Visit the **PlaySEM SE Video Player** wiki at: https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki<br />
 Please, report any application crash (or bug) via [issue tracker](https://github.com/estevaosaleme/PlaySEM_SERenderer/issues).
