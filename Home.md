@@ -18,14 +18,14 @@ Related papers:
 
 **Configuration (config.properties):**<br />
 `### PlaySEM SE Renderer - Settings`<br />
-`# Enable console for simulation of devices. This option disables communication with real devices.`<br />
+`# This option disables communication with real devices and uses the console to output the commands.`<br />
 `emulateDevices=true`<br />
-`# Show information about timeline processing in the console.`<br />
+`# It shows information about processing in the console.`<br />
 `debugMode=true`<br />
-`# Specifies the serial port for communication with devices.`<br />
+`# It specifies a serial port for communication with devices.`<br />
 `serial_port=COM3`
 <br />
-`# Specifies the protocol to communicate with multimedia applications (it requires the version 1.1.0 or higher). Choices: UPNP, COAP, MQTT, WEBSOCKET.`<br />
+`# It specifies a protocol to communicate with multimedia applications (it requires the version 1.1.0 or higher). Choices: UPNP, COAP, MQTT, WEBSOCKET.`<br />
 `communicationMode=UPNP`
 ***
 Visit the **PlaySEM SE Video Player** wiki at: https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki<br />
