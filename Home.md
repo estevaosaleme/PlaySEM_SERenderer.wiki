@@ -12,9 +12,9 @@ Related papers:
 * RXTX library (http://rxtx.qbang.org/wiki/index.php/Installation or http://www.agaveblue.org/howtos/Comm_How-To.shtml). Not required for emulation.
 
 **Running:**
-* [Download](https://github.com/estevaosaleme/PlaySEM_SERenderer/releases) last release
-* Uncompress PlaySEM_SERenderer_< version >.zip
-* `java -jar PlaySEM_SERenderer.jar -Dcom.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.fastBoot=true`
+* [Download](https://github.com/estevaosaleme/PlaySEM_SERenderer/releases) the last release
+* Uncompress the file PlaySEM_SERenderer_< version >.zip
+* Run the command `java -jar PlaySEM_SERenderer.jar -Dcom.sun.xml.internal.bind.v2.runtime.JAXBContextImpl.fastBoot=true`
 
 **Configuration (config.properties):**<br />
 `### PlaySEM SE Renderer - Settings`<br />
