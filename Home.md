@@ -28,7 +28,7 @@ Related papers:
 `# Specifies the serial port for communication with devices.`<br />
 `serial_port=COM3`
 <br />
-`# Specifies the protocol to communicate with multimedia applications (it need version 1.1.0 or higher). Choices: UPNP, COAP, MQTT, WEBSOCKET.`<br />
+`# Specifies the protocol to communicate with multimedia applications (it requires the version 1.1.0 or higher). Choices: UPNP, COAP, MQTT, WEBSOCKET.`<br />
 `communicationMode=UPNP`
 ***
 Visit the **PlaySEM SE Video Player** wiki at: https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki<br />
